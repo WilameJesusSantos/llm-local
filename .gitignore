@@ -1,0 +1,10 @@
+*.keystore
+build/
+*.apk
+*.exe
+*.gguf
+*.so
+*.class
+*.zip
+*.res
+llama.cpp/
